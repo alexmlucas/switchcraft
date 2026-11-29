@@ -922,9 +922,8 @@
 		(descr "Generic 6mm SW tactile push button")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW3"
-			(at 3.25 -2 0)
+			(at 3.25 2.25 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "bbc93038-e629-4c35-93a0-38b9d1b501ed")
 			(effects
 				(font
@@ -16997,9 +16996,8 @@
 		(descr "Generic 6mm SW tactile push button")
 		(tags "tact sw push 6mm")
 		(property "Reference" "SW2"
-			(at 3.25 -2 0)
+			(at 3.25 2.25 0)
 			(layer "F.SilkS")
-			(hide yes)
 			(uuid "36ddad42-444a-47bd-883b-8833b936da43")
 			(effects
 				(font
