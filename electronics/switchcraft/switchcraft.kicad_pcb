@@ -24008,6 +24008,138 @@
 			(justify right)
 		)
 	)
+	(gr_text "1"
+		(at 120.79 69.7 0)
+		(layer "F.SilkS")
+		(uuid "522060fc-b7c3-4762-ad7b-1b8738622eca")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "2"
+		(at 120.79 83.8336 0)
+		(layer "F.SilkS")
+		(uuid "efa5b965-d903-45f7-8f53-f3c72b28019f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "3"
+		(at 120.79 97.9772 0)
+		(layer "F.SilkS")
+		(uuid "66fedb15-d9c3-4854-ab33-e16dbd52536c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "4"
+		(at 120.79 112.3008 0)
+		(layer "F.SilkS")
+		(uuid "7d5b9d82-4ac0-4ba5-a76e-162029ef86fe")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "5"
+		(at 120.79 126.02 0)
+		(layer "F.SilkS")
+		(uuid "e9e1df80-e961-4664-acef-11bf0ee071f1")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "V1"
+		(at 120.79 140.8 0)
+		(layer "F.SilkS")
+		(uuid "782d3fa1-9210-4e59-8a27-8c1a5c7979a3")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "6"
+		(at 159.64 69.7 0)
+		(layer "F.SilkS")
+		(uuid "573496b6-0f74-41b2-a02c-417f0b90bad7")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "7"
+		(at 159.64 83.8336 0)
+		(layer "F.SilkS")
+		(uuid "50d2e958-6a08-43ee-bbb7-0bbe1a246c20")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "8"
+		(at 159.64 97.9772 0)
+		(layer "F.SilkS")
+		(uuid "839ac431-0541-4009-8223-25f50e5f2026")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "9"
+		(at 159.64 112.3008 0)
+		(layer "F.SilkS")
+		(uuid "7bb2a9e1-a33e-4891-a19e-b2c9312d9eff")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "10"
+		(at 159.64 125.9 0)
+		(layer "F.SilkS")
+		(uuid "b22ede6a-4b0d-48d0-aad3-b1a5e539585a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(gr_text "V2"
+		(at 159.64 140.8 0)
+		(layer "F.SilkS")
+		(uuid "cf34971e-c54a-4387-a2ae-f1577527b693")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+			)
+		)
+	)
 	(segment
 		(start 163.95 137.25)
 		(end 170.45 137.25)
