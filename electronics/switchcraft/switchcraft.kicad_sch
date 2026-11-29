@@ -2078,7 +2078,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Module:RaspberryPi_Pico_Common_Unspecified"
+		(property "Footprint" "switchcraft:RaspberryPi_Pico_FlexyPin"
 			(at 104.14 133.35 0)
 			(effects
 				(font

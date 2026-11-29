@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "switchcraft")(type "KiCad")(uri "${KIPRJMOD}/switchcraft.pretty")(options "")(descr "Switchcraft project footprints"))
+)
